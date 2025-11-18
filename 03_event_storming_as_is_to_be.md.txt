@@ -1,0 +1,113 @@
+1. Wprowadzenie
+
+Poniższy opis przedstawia uproszczony Event Storming dla Floowe — w zakresie funkcji dostępnych w obecnej wersji oraz kierunków, które naturalnie wynikają z potrzeb użytkowników i logiki produktu. Analiza została oparta na publicznych materiałach oraz faktycznych próbach skorzystania z aplikacji (w tym rejestracji, która na ten moment nie działa).
+
+2. AS-IS — jak wygląda produkt dzisiaj
+Aktorzy
+
+Nowy użytkownik (próbuje się zarejestrować)
+
+Zarejestrowany użytkownik (korzysta z treści)
+
+Silnik generujący treści (AI)
+
+Integracje social media
+
+Plugin CMS
+
+Kluczowe wydarzenia (AS-IS)
+1. Próba rejestracji
+
+Użytkownik wprowadza e-mail i hasło. System nie reaguje lub nie wysyła kodu potwierdzającego — proces kończy się w tym miejscu.
+
+2. Próba założenia konta przez plan płatny
+
+Wybór płatnego planu (np. 250 zł) również nie inicjuje przejścia do płatności. Formularz zatrzymuje się na ekranie wyboru pakietu.
+
+3. Generowanie artykułu (dla istniejących kont)
+
+Na podstawie tematu system tworzy szkic artykułu. To główne zdarzenie domenowe w działającej części aplikacji.
+
+4. Generowanie postów social media
+
+Na bazie artykułu tworzone są krótkie treści do wykorzystania w kanałach społecznościowych.
+
+5. Publikacja treści
+
+Po konfiguracji integracji użytkownik może wysłać artykuł na stronę lub do social media jednym kliknięciem.
+
+3. TO-BE — proponowany kierunek rozwoju
+Aktorzy (TO-BE)
+
+Użytkownik po pełnym onboardingu
+
+AI Content Engine
+
+SEO analizator
+
+Scheduler publikacji
+
+Narzędzia marketing automation
+
+Nowe zdarzenia (TO-BE)
+1. Ukończony onboarding z minimalną personalizacją
+
+Użytkownik przechodzi prosty onboarding (branża, cel treści).
+Event: Onboarding_Completed
+
+2. Automatyczne propozycje tematów + mini plan treści
+
+System tworzy zestaw tematów i rekomendacji na bazie profilu użytkownika.
+Event: Content_Plan_Ready
+
+3. Ocena jakości treści (SEO + czytelność)
+
+Po wygenerowaniu artykułu system zwraca wynik i sugestie.
+Event: SEO_Score_Calculated
+
+4. Harmonogram publikacji
+
+Użytkownik ustawia dzień i godzinę, a system publikuje automatycznie.
+Event: Content_Scheduled
+
+5. Dystrybucja treści poza social media
+
+Automatyczna wysyłka treści do narzędzi e-mail marketingu / CRM.
+Event: Content_Distributed
+
+4. Systemy i integracje
+AS-IS
+
+Social media API
+
+Plugin CMS
+
+AI generator tekstów i grafik
+
+TO-BE
+
+SEO analyzer
+
+Scheduler publikacji
+
+Integracja z narzędziami mailingowymi i CRM
+
+Stabilna integracja z bramką płatniczą
+
+Wzmocniony proces onboardingu
+
+5. Podsumowanie
+
+AS-IS wskazuje jasno, że podstawowym problemem jest niedziałająca rejestracja, która blokuje cały przepływ użytkownika. TO-BE koncentruje się na:
+
+stabilnym onboardingu,
+
+lepszej personalizacji treści,
+
+automatyzacji publikacji i planowaniu,
+
+rozszerzeniu integracji marketingowych,
+
+poprawie płatności i aktywacji konta.
+
+Dzięki temu produkt zyskuje spójność i realnie wspiera użytkownika w prowadzeniu działań content marketingowych.

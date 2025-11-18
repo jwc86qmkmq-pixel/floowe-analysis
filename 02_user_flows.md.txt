@@ -1,0 +1,84 @@
+02_user_flows.md
+1. Wprowadzenie
+
+Celem tego dokumentu jest opis kluczowych przepływów użytkownika w aplikacji Floowe, obejmujących procesy rejestracji, logowania, tworzenia treści, obsługi płatności oraz integracji z systemami zewnętrznymi. Analiza została przygotowana na podstawie publicznie dostępnych źródeł oraz faktycznych prób przejścia user flow na stronie produktu.
+
+2. Proces rejestracji i logowania
+
+Proces rejestracji w aktualnej wersji Floowe jest uproszczony i opiera się wyłącznie na podaniu adresu e-mail oraz hasła. System nie zbiera żadnych dodatkowych danych dotyczących działalności użytkownika, branży czy grupy docelowej — rejestracja nie pełni więc funkcji onboardingowej ani nie stanowi podstawy do personalizacji treści.
+
+W trakcie analizy zaobserwowano istotne problemy techniczne, które uniemożliwiają przejście tego procesu zarówno w opcji darmowej, jak i płatnej:
+
+kliknięcie przycisku „Zarejestruj” nie powoduje żadnej reakcji systemu,
+
+jeśli proces wymaga kodu weryfikacyjnego, nie jest on dostarczany na podany adres e-mail,
+
+próba resetu hasła kończy się podobnym problemem — kod również nie dociera,
+
+moduł pomocy (widget czatu) oczekuje kodu potwierdzającego, który także nie nadchodzi,
+
+próba założenia konta poprzez wybór planu płatnego (m.in. pakietu za 250 zł) również kończy się niepowodzeniem — po wyborze planu formularz nie przechodzi dalej, a system nie inicjuje ani procesu rejestracji, ani procesu płatności.
+
+Obie ścieżki wejścia do aplikacji — darmowa i subskrypcyjna — są w obecnej wersji niestabilne, co uniemożliwia przeprowadzenie pełnego przepływu użytkownika oraz przetestowanie funkcjonalności aplikacji z perspektywy nowego klienta.
+
+Logowanie funkcjonuje standardowo (e-mail + hasło), jednak jego użycie jest możliwe dopiero po skutecznym przejściu procesu rejestracji, co obecnie stanowi krytyczne ograniczenie.
+
+3. Kluczowe przypadki użycia
+
+Opis przypadków użycia został przygotowany na podstawie materiałów dostępnych na stronie produktu, ponieważ problemy z rejestracją uniemożliwiły praktyczne przejście wszystkich kroków w aplikacji.
+
+Tworzenie nowego artykułu
+
+Użytkownik może wybrać jeden z tematów proponowanych przez system lub zaproponować własny. Floowe generuje artykuł na podstawie analizy popularnych treści i słów kluczowych w danej branży.
+
+Edycja treści i grafik
+
+Wbudowany edytor umożliwia modyfikowanie struktury tekstu, tonu wypowiedzi oraz poszczególnych sekcji. Użytkownik może też dodawać grafiki, korzystać z bibliotek stockowych lub generować obrazy z użyciem AI.
+
+Generowanie postów do social media
+
+Na podstawie stworzonego artykułu system tworzy zestaw krótkich postów zoptymalizowanych pod różne kanały (Facebook, LinkedIn, X). Użytkownik może je edytować lub zaakceptować.
+
+Automatyczna publikacja
+
+Po skonfigurowaniu integracji użytkownik może jednym kliknięciem opublikować artykuł i posty na swoich kanałach społecznościowych oraz na własnej stronie internetowej (z użyciem dedykowanego pluginu).
+
+Zarządzanie treściami
+
+System przechowuje historię wygenerowanych artykułów i postów, co umożliwia ich ponowne wykorzystanie, aktualizację oraz analizę.
+
+4. Przepływ płatności
+
+Floowe wykorzystuje model subskrypcyjny. Użytkownik wybiera plan, a następnie przechodzi do płatności obsługiwanej przez zewnętrznego operatora. Po zatwierdzeniu subskrypcji system automatycznie przypisuje nowy limit treści i aktywuje odpowiednie funkcje.
+
+W praktyce próba przejścia procesu płatności nie powiodła się — po wybraniu planu w wysokości 250 zł system nie inicjuje płatności ani nie przekierowuje użytkownika do zewnętrznego procesora. Formularz nie wykonuje żadnej akcji, co uniemożliwia zakup subskrypcji i dokończenie rejestracji tą ścieżką.
+
+5. Integracje z systemami zewnętrznymi
+
+Floowe umożliwia integracje z:
+
+Mediami społecznościowymi
+
+System wspiera publikację na:
+
+Facebook,
+
+LinkedIn,
+
+X (Twitter).
+
+Publikacja treści jest możliwa po jednorazowej autoryzacji konta użytkownika w danej platformie.
+
+Stroną internetową
+
+Aplikacja oferuje dedykowany plugin umożliwiający publikację artykułów bezpośrednio na stronie użytkownika. Integracja eliminuje konieczność ręcznego kopiowania treści do CMS.
+
+Narzędziami marketingowymi
+
+Zgodnie z deklaracjami na stronie, Floowe może integrować się z narzędziami takimi jak CRM czy platformy e-mail marketingu, co pozwala wykorzystywać generowane treści w kampaniach mailingowych i automatyzacjach marketingowych.
+
+6. Podsumowanie
+
+Analiza przepływów użytkownika w Floowe wskazuje na to, że produkt obejmuje szeroki zakres funkcji związanych z generowaniem, edycją i publikowaniem treści, a także integracją z zewnętrznymi systemami marketingowymi. Kluczową wartość narzędzia stanowi automatyzacja procesu publikacji oraz tworzenie treści zoptymalizowanych pod SEO.
+
+Najistotniejszym wnioskiem jest jednak to, że obecne problemy techniczne związane z rejestracją — zarówno w modelu darmowym, jak i subskrypcyjnym — uniemożliwiają nowym użytkownikom rozpoczęcie pracy z produktem. Jest to krytyczna bariera wejścia, która wpływa bezpośrednio na doświadczenie użytkownika oraz konwersję z ruchu marketingowego.

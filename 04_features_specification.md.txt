@@ -1,0 +1,118 @@
+1. Cel dokumentu
+
+Poniżej opisuję trzy funkcje, które w mojej ocenie są najbardziej potrzebne, żeby Floowe mogło działać stabilnie i realnie wspierać użytkowników w publikacji treści. Każda funkcja zawiera krótki opis, wymagania, uzasadnienie biznesowe oraz najważniejsze konsekwencje techniczne.
+
+Funkcja 1: Poprawiony onboarding i rejestracja
+User Story
+
+Jako nowy użytkownik chcę bez problemu utworzyć konto, aby móc korzystać z aplikacji i przejść do generowania pierwszych treści.
+
+Najważniejsze wymagania
+
+Rejestracja działa zarówno dla planu darmowego, jak i płatnego.
+
+Kod potwierdzający przychodzi bez opóźnień.
+
+Formularz waliduje błędy i informuje użytkownika, co poprawić.
+
+Proces płatności poprawnie się inicjuje (obecnie nie działa).
+
+System obsługuje ponowne wysłanie kodu.
+
+Uzasadnienie biznesowe
+
+Obecny problem z rejestracją całkowicie blokuje konwersję — użytkownicy nie są w stanie wejść do produktu. To powoduje utratę potencjalnych przychodów oraz kosztuje ruch marketingowy, który nie przynosi żadnych efektów. To najważniejszy element do poprawy.
+
+Przegląd techniczny
+
+naprawa logiki backendu odpowiedzialnej za rejestrację i weryfikację,
+
+poprawa integracji z providerem mail/SMS,
+
+inicjowanie płatności dla planów płatnych,
+
+dodanie logowania błędów i monitoringu przepływu,
+
+aktualizacja frontu (walidacje, obsługa błędów).
+
+Ryzyka
+
+zależność od zewnętrznych dostawców wiadomości,
+
+możliwe konflikty z istniejącym systemem logowania,
+
+konieczność refaktoryzacji endpointów.
+
+Funkcja 2: Podstawowa analiza SEO dla artykułów
+User Story
+
+Jako autor treści chcę zobaczyć krótką ocenę SEO oraz najważniejsze wskazówki, aby mój artykuł miał większe szanse na wygenerowanie ruchu organicznego.
+
+Najważniejsze wymagania
+
+szybka ocena jakości tekstu (wskaźnik + kolor).
+
+kilka kluczowych sugestii optymalizacyjnych (nie lista na 2 strony).
+
+wykrywanie nadmiernie powtarzanych fraz.
+
+analiza działa również dla innych języków niż PL.
+
+Uzasadnienie biznesowe
+
+SEO to główna obietnica, z którą Floowe jest promowane. Użytkownicy muszą wiedzieć, czy wygenerowane treści mają sens z punktu widzenia widoczności w Google. Funkcja poprawia retencję i zwiększa wartość produktu dla klientów biznesowych.
+
+Przegląd techniczny
+
+osobny lekki serwis analizujący treść (proste reguły + NLP),
+
+integracja z obecnym generatorem treści,
+
+komponent frontendowy wyświetlający ocenę i sugestie.
+
+Ryzyka
+
+trudności z obsługą wielu języków,
+
+zbyt ogólne sugestie mogą być odbierane jako “nieprzydatne”,
+
+analiza dużych tekstów może obciążać serwer.
+
+Funkcja 3: Harmonogram publikacji
+User Story
+
+Jako użytkownik chcę zaplanować publikację artykułów i postów, aby automatyzować komunikację i nie wracać codziennie do aplikacji.
+
+Najważniejsze wymagania
+
+możliwość ustawienia konkretnej daty i godziny publikacji,
+
+automatyczna publikacja w odpowiednim terminie,
+
+widok zaplanowanych treści,
+
+obsługa błędów (np. nieudana publikacja przez API social media).
+
+Uzasadnienie biznesowe
+
+Firmy i freelancerzy muszą komunikować się regularnie, ale nie zawsze mają czas, żeby robić to ręcznie. Harmonogram pozwala przesuwać Floowe w stronę prostego narzędzia marketing automation, co podnosi wartość subskrypcji i ułatwia codzienną pracę.
+
+Przegląd techniczny
+
+moduł harmonogramu (np. opartego o kolejki zadań),
+
+integracje z API social media i pluginem CMS,
+
+mechanizmy retry przy błędach po stronie platform zewnętrznych.
+
+Ryzyka
+
+ograniczenia API serwisów społecznościowych,
+
+konieczność stałego monitoringu zadań,
+
+skalowanie przy dużej liczbie zaplanowanych publikacji.
+
+Podsumowanie
+
+Każda z powyższych funkcji wynika bezpośrednio z obserwacji produktu i zachowań użytkowników. Pierwsza jest krytyczna, dwie kolejne realnie zwiększają wartość plateforme i porządkują proces tworzenia oraz publikowania treści. Razem stanowią spójny kierunek rozwoju Floowe.

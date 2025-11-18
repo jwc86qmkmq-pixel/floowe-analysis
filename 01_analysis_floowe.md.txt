@@ -1,0 +1,56 @@
+01_analysis_floowe.md
+1. Cel produktu i jego pozycjonowanie
+
+Floowe to narzędzie typu marketing automation, które umożliwia tworzenie, optymalizowanie oraz publikowanie treści z wykorzystaniem sztucznej inteligencji. Jego głównym celem jest wsparcie firm i twórców w budowaniu widoczności online poprzez skrócenie czasu potrzebnego na przygotowanie wysokiej jakości materiałów marketingowych. Produkt integruje proces generowania artykułów, tworzenia grafik oraz dystrybucji treści w różnych kanałach komunikacji, zapewniając spójną i efektywną obsługę całego cyklu publikacyjnego.
+
+Floowe wpisuje się w segment narzędzi wspierających działania SEO oraz regularną komunikację w mediach społecznościowych, kierowanych zarówno do małych firm, jak i osób budujących markę osobistą.
+
+2. Problemy biznesowe, które rozwiązuje Floowe
+
+Dla większości firm przygotowanie artykułów, wpisów blogowych i postów social media jest procesem czasochłonnym i wymaga zaangażowania kilku osób: copywritera, grafika i specjalisty od social media. Brak regularności publikacji bezpośrednio wpływa na widoczność w wyszukiwarkach oraz odbiór marki przez klientów.
+
+Floowe rozwiązuje te problemy poprzez automatyzację najważniejszych etapów procesu — generowanie treści, przygotowanie grafik, tworzenie postów oraz ich publikację. Dzięki temu użytkownicy mogą prowadzić regularną komunikację bez ponoszenia dodatkowych kosztów operacyjnych i bez konieczności posiadania specjalistycznej wiedzy.
+
+3. Kluczowe funkcjonalności
+
+Floowe obejmuje pełny zakres funkcji potrzebnych do tworzenia i publikowania treści marketingowych:
+
+Generowanie artykułów
+System analizuje treści popularne w danej branży i proponuje tematy artykułów. Użytkownik może wybrać jedną z propozycji lub wprowadzić własny pomysł.
+
+Edycja i personalizacja treści
+Wbudowany edytor umożliwia bieżące nanoszenie poprawek oraz dopasowywanie stylu tekstu do potrzeb użytkownika. Podczas rejestracji użytkownik podaje informacje o działalności i grupie docelowej, co pozwala systemowi generować bardziej trafne, spersonalizowane treści.
+
+Obsługa grafik
+Użytkownik może dodawać własne zdjęcia, korzystać z gotowych bibliotek lub generować grafiki przy użyciu AI.
+
+Tworzenie postów w social media
+Po przygotowaniu artykułu system automatycznie generuje zestaw postów gotowych do publikacji na platformach społecznościowych.
+
+Automatyczna publikacja
+Połączenie Floowe z mediami społecznościowymi lub stroną internetową umożliwia publikowanie treści jednym kliknięciem. Dotyczy to zarówno artykułów, jak i postów.
+
+Wsparcie SEO
+Treści generowane przez system uwzględniają słowa kluczowe, co pomaga w zwiększaniu widoczności w wynikach wyszukiwania.
+
+4. Grupa docelowa
+
+Z narzędzia korzystają głównie małe i średnie przedsiębiorstwa, freelancerzy, specjaliści budujący markę osobistą oraz twórcy publikujący treści eksperckie. Floowe odpowiada także na potrzeby agencji marketingowych, które chcą przyspieszyć procesy związane z tworzeniem treści dla klientów.
+
+5. Model biznesowy
+
+Produkt działa w modelu subskrypcyjnym, a poszczególne plany różnią się przede wszystkim liczbą artykułów, które można generować w ciągu miesiąca. Każdy plan obejmuje obsługę automatycznej publikacji, tworzenie postów oraz dostęp do funkcji edycji i personalizacji treści.
+
+6. Doświadczenie użytkownika
+
+Interfejs Floowe został opracowany w taki sposób, aby prowadzić użytkownika przez kolejne etapy pracy nad treścią w sposób naturalny i intuicyjny. Cały proces opiera się na prostym przepływie: stworzenie — edycja — publikacja. Dzięki temu narzędzie nie wymaga wiedzy technicznej i może być obsługiwane przez osoby bez doświadczenia marketingowego.
+
+7. Integracje z systemami zewnętrznymi
+
+Możliwości integracji są jednym z kluczowych elementów produktu. Floowe współpracuje z mediami społecznościowymi, co pozwala użytkownikowi publikować treści bezpośrednio z poziomu aplikacji. Połączenie ze stroną internetową odbywa się za pomocą dedykowanego pluginu, który automatyzuje publikację artykułów i eliminuje konieczność ręcznej obsługi w panelu CMS.
+
+Podczas konfiguracji konta użytkownik uzupełnia dane dotyczące swojej branży oraz odbiorców, co pozwala systemowi generować treści dopasowane do potrzeb firmy. Floowe może także współpracować z narzędziami marketingowymi, takimi jak systemy CRM czy platformy e-mail marketingowe, dzięki czemu treści przygotowane w narzędziu mogą być wykorzystywane w kampaniach, newsletterach oraz automatycznych sekwencjach komunikacji. Integracje te zwiększają spójność działań marketingowych i skracają czas potrzebny na ich realizację.
+
+8. Najważniejsze wnioski
+
+Floowe stanowi kompleksowe narzędzie do automatyzacji działań content marketingowych. Jego największą przewagą jest możliwość przeprowadzenia całego procesu — od pomysłu po publikację — w jednym miejscu, co znacząco zmniejsza nakład pracy i eliminuje potrzebę angażowania wielu specjalistów. Dzięki integracjom, personalizacji oraz wsparciu SEO produkt realnie wspiera firmy w budowaniu widoczności online i prowadzeniu regularnej komunikacji z odbiorcami.
